@@ -1,15 +1,14 @@
 ## Used Technologies:
-* C#
+* **C#**
   * Events
   * Regex
   * GUIDs
   * Embeded resources (button icons by flaticon.com)
-* Visual studio
+* **Visual studio**
   * debuging
   * custom snippets
   * post build-events
-* Revit API
-* WPF 
+* **WPF**
   * Binding
     * INotifyPropertyChanged
     * UpdateSourceTrigger
@@ -17,12 +16,13 @@
   * MS Blend Interaction Event Triggers
   * Commands instead of methods
   * RelayCommand to wrap methods
-* Design patterns
+* **Design patterns**
   * MVVM
   * Builder pattern
-* Unit Tests
+* **Unit Tests**
   * Adjustment and use of custom test framework "RvtUnit" by Arup based on NUnit framework to unit test in Autodesk Revit enviroment
-* IronPython
+* **Revit API**
+* **IronPython**
   * two way comunication between invoking C# code
   * clr usage
   * .NET classes usage
