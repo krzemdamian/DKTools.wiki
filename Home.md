@@ -1,5 +1,5 @@
 # Welcome to the DKTools wiki!
 ## List of content:
 * Installation
-* Used techniques
+* [Used Technologies](https://github.com/krzemdamian/DKTools/wiki/Used-Technologies)
 * Command descriptions
