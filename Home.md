@@ -1,4 +1,4 @@
-# Welcome to the DKTools wiki!
+### Welcome to the DKTools wiki!
 ## List of content:
 * [Introduciton](https://github.com/krzemdamian/DKTools/wiki/Introduction)
 * Installation
