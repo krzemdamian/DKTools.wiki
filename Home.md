@@ -3,4 +3,4 @@
 * [Introduciton](https://github.com/krzemdamian/DKTools/wiki/Introduction)
 * Installation
 * [Used Technologies](https://github.com/krzemdamian/DKTools/wiki/Used-Technologies)
-* [Command descriptions](https://github.com/krzemdamian/DKTools/wiki/Parameter-Editor-Dockable-Panel)
+* [Command Descriptions](https://github.com/krzemdamian/DKTools/wiki/Command-Descriptions)
