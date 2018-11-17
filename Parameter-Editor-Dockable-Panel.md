@@ -7,6 +7,6 @@ It helps editing length coded in 4 or 5 digit string chunk where one unit is 1/3
 ![Parameter Editor icon](image/Ribbon/parameter_editor_ribbon.png)
 
 ### Animation
-_click gif to open in full resolution_
+_**click gif** to open in full resolution_
 
 [![gif showing Parameter Editor usage](image/ParameterEditor/parameter_editor-8.gif)](https://raw.githubusercontent.com/wiki/krzemdamian/DKTools/image/ParameterEditor/parameter_editor-8.gif)
