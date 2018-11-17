@@ -1,5 +1,5 @@
 ## Ribbon:
-![ribbon](image/Ribbon/new_ribbon.png)
+![ribbon](/image/Ribbon/new_ribbon.png)
 ### Info
 ### Visual
 ### Selection
