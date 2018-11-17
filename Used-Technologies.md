@@ -11,6 +11,7 @@
 * **WPF**
   * Binding
     * INotifyPropertyChanged
+    * DependencyProperty
     * UpdateSourceTrigger
   * MVVM
   * MS Blend Interaction Event Triggers
@@ -20,10 +21,10 @@
   * MVVM
   * Builder pattern
 * **Unit Tests**
-  * Adjustment and use of custom test framework "RvtUnit" by Arup based on NUnit framework to unit test in Autodesk Revit enviroment
+  * Adjustment and use of custom test framework "RvtUnit" by Arup based on NUnit framework to unit test in Autodesk Revit environment
 * **Revit API**
 * **IronPython**
-  * two way comunication between invoking C# code
+  * two-way communication between invoking C# code
   * clr usage
   * .NET classes usage
 
