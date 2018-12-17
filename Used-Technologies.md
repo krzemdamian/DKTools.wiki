@@ -1,10 +1,14 @@
 ## Used Technologies:
 * **C#**
+  * Reflection
+  * Emit OpCode to dynamic assembly
+  * Microsoft.Scripting
   * Events
   * Regex
   * GUIDs
   * Embeded resources (button icons by flaticon.com)
 * **Visual studio**
+  * ildasm.exe development tool
   * debuging
   * custom snippets
   * post build-events
@@ -23,8 +27,20 @@
 * **Unit Tests**
   * Adjustment and use of custom test framework "RvtUnit" by Arup based on NUnit framework to unit test in Autodesk Revit environment
 * **Revit API**
+  * Dockable Panel
+  * External Event
+  * Filters
+  * Collectors
+  * Geometry
+  * Selectors
 * **IronPython**
   * two-way communication between invoking C# code
   * clr usage
   * .NET classes usage
+  * Windows Forms
+  * classes
+  * functions
+  * tuples
+  * list, set comprehensions
+  
 
