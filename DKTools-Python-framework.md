@@ -31,3 +31,8 @@ When the script is used for the first time MyPythonEngine compiles the script an
 \_**event_** is [ExternalEvent ](http://www.revitapidocs.com/2018/05089477-4612-35b2-81a2-89c4f44370ea.htm). You use this object to invoke script saved to rvt.\_event_path_[0] variable in external event.  
 
 \_**variables_** this is a Dictionary\<string, dynamic\>. Thanks to this dictionary you can save all your object you want to share between other scripts. This is repository you preserve information between command invocations.  
+
+
+## Own script development
+*in progress*  
+*here you will find tips how to develop your own script*
