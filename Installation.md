@@ -11,6 +11,6 @@ You have to close Revit because DKTools instantiate required components during R
 C:\ProgramData\Autodesk\Revit\Addins\\**XXXX**  
   
 ![](image/Installation/folder_path_2018.png)  
-where **XXXX** is the version you have chosen to install.
+where **XXXX** is the version you have chosen to install.  
 5. That's it!  
 Now you can run Revit and use DKTools extension!
