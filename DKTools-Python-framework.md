@@ -1,5 +1,6 @@
 # Framework structure
 DKTools have the ability to create buttons and invoke scripts you have registered in ..\DKTools\PythonScripts\\**ScriptsSettings.xml**.  
+On more how to register your script visit [How to add your own script?](https://github.com/krzemdamian/DKTools/wiki/How-to-add-your-own-script%3F) wiki page.  
 Behind the scenes, the DKTools app emits types based on the XML configuration to the dynamic assembly and saves it at ..\DKTools\PythonScripts\\**DynamicProxy.dll**.  
 The procedure takes place at Revit application startup. Revit API requires those types to invoke Revit commands.  
   
