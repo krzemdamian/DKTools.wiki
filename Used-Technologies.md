@@ -38,6 +38,7 @@
   * clr usage
   * .NET classes usage
   * Windows Forms
+  * modules
   * classes
   * functions
   * tuples
