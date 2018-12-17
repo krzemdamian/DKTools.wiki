@@ -2,7 +2,9 @@
 In DKTools you can add your own python script and application will add it to its pulldown buttons.  
 To do so you need to register your scripts in the XML configuration file.  
 You can find the XML configuration file in the folder with the application:  
-C:\ProgramData\Autodesk\Revit\Addins\2017\DKTools\PythonScripts\\**ScriptsSettings.xml**
+C:\ProgramData\Autodesk\Revit\Addins\2017\DKTools\PythonScripts\\**ScriptsSettings.xml**  
+  
+Read [DKTools Python framework](https://github.com/krzemdamian/DKTools/wiki/DKTools-Python-framework) to get to know how it works.
 
 ## ScriptsSettings.xml
 Following you can see a block of xml code with script registration:
