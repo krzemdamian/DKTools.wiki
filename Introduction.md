@@ -1,7 +1,8 @@
 ### Current version
 The current version of DKTools is eventually named as DKTools_v2.0.  
 It was refactored to the object-oriented manner. Python scripts are no longer hardcoded to the C# code. Now all python scripts are registered in the XML file with scripts buttons configuration. How to add your own python scripts as buttons in DKTools app you can find on DKTools wiki.
-DKTools on ribbon now looks like that:
+DKTools on ribbon now looks like that:  
+![](image/Introduction/new_ribbon.png)  
 The idea was to use blue icons to express that these are C# buttons.  
 All other buttons are registered via XML file.  
 Icons are downloaded from [flaticon.com](https://flaticon.com).
