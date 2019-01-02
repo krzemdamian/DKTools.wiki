@@ -1,7 +1,7 @@
 ## Parameter Editior
 ### Description
-Parameter editor is a dockable panel for Revit.
-It helps editing length coded in 4 or 5 digit string chunk where one unit is 1/32".
+Parameter editor is a dockable panel for Revit.  
+It helps to edit length notated in 4 or 5 digit string chunk where one unit is 1/32".
 
 ### Icon
 ![Parameter Editor icon](image/Ribbon/parameter_editor_ribbon.png)
