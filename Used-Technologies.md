@@ -2,6 +2,7 @@
 * **C#**
   * OOP
   * SOLID
+  * IoC with Casle.Windsor
   * Clean code principles
   * Reflection
   * Emit OpCode to dynamic assembly
@@ -29,6 +30,7 @@
   * Builder pattern
 * **Unit Tests**
   * Adjustment and use of custom test framework "RvtUnit" by Arup based on NUnit framework to unit test in Autodesk Revit environment
+  * Arrange / Act / Assert (1 assertion per test)
 * **Revit API**
   * Dockable Panel
   * External Event
