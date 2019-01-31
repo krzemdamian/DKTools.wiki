@@ -10,6 +10,7 @@
   * Events
   * Regex
   * GUIDs
+  * ResouceMenager
   * Embeded resources (button icons by flaticon.com)
 * **Visual studio**
   * ildasm.exe development tool
