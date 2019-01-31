@@ -2,7 +2,7 @@
 * **C#**
   * OOP
   * SOLID
-  * IoC with Casle.Windsor
+  * IoC with Castle.Windsor
   * Clean code principles
   * Reflection
   * Emit OpCode to dynamic assembly
