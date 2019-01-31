@@ -1,5 +1,8 @@
 ## Used Technologies:
 * **C#**
+  * OOP
+  * SOLID
+  * Clean code principles
   * Reflection
   * Emit OpCode to dynamic assembly
   * Microsoft.Scripting
